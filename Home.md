@@ -1,6 +1,6 @@
-① ブラウザがURLを叩く
-      ↓
-② Tomcat が受け取る （サーバー）
+① ブラウザがURLを叩く<br>
+      ↓<br>
+② Tomcat が受け取る （サーバー）<br>
       ↓
 ③ Tomcat が URL に対応する Servlet を探す
       ↓
